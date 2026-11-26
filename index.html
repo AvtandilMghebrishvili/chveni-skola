@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="ka">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f6f4fb">
+  <meta name="description" content="სასკოლო კვება, სწავლა და კლასების ინიციატივები ერთ სივრცეში.">
+  <title>ჩვენი სკოლა — სკოლის ციფრული სივრცე</title>
+  <link rel="icon" href="assets/home.webp">
+  <link rel="preload" href="assets/noto-georgian.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="styles.css">
+  <script src="data.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">შინაარსზე გადასვლა</a>
+  <header class="top">
+    <div class="top-inner">
+      <a class="brand" href="#home">
+        <span class="brand-icon"><img src="assets/home.webp" alt="" width="28" height="28"></span>
+        <span>ჩვენი სკოლა<small>სკოლის ციფრული სივრცე</small></span>
+      </a>
+      <div class="top-actions">
+        <label class="grade-control"><img src="assets/book.webp" width="21" height="21" alt=""><span class="sr-only">აირჩიე კლასი</span><select id="grade" aria-describedby="grade-level"></select></label><span id="grade-level" class="grade-level"></span>
+        <a class="profile" href="#records" aria-label="ჩემი ჩანაწერები" title="ჩემი ჩანაწერები"><img src="assets/person.webp" width="24" height="24" alt=""></a>
+      </div>
+    </div>
+    <div class="nav-wrap"><nav id="navigation" aria-label="მთავარი მენიუ"></nav></div>
+  </header>
+  <main id="main" tabindex="-1"></main>
+  <footer class="site-footer"><span>ჩვენი სკოლა</span><p>საჩვენებელი ვერსია · ჩანაწერები ინახება ამ ბრაუზერში.</p></footer>
+  <dialog id="modal" aria-labelledby="modal-title"></dialog>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <noscript><p class="no-script">საიტის ფუნქციების გამოსაყენებლად ჩართე JavaScript.</p></noscript>
+</body>
+</html>
